@@ -1,0 +1,28 @@
+COLA NO BUMBO - versão para instalar no Android
+
+O que tem aqui
+- index.html: o app
+- manifest.webmanifest, sw.js e os ícones .png: o que faz ele virar app instalável e funcionar sem internet
+
+1. Colocar no ar (GitHub Pages, de graça)
+   a) Crie uma conta em github.com, se ainda não tiver.
+   b) Crie um repositório público chamado cola-no-bumbo (botão "New").
+   c) No repositório, clique em "Add file" > "Upload files" e arraste TODOS os arquivos desta pasta
+      (os arquivos soltos, não a pasta nem o .zip). Clique em "Commit changes".
+   d) Vá em Settings > Pages. Em "Build and deployment", Source: "Deploy from a branch".
+      Escolha a branch "main" e a pasta "/ (root)" e clique em Save.
+   e) Em um ou dois minutos o app fica em: https://SEU-USUARIO.github.io/cola-no-bumbo/
+
+2. Instalar no celular
+   a) Abra esse endereço no Chrome do Android.
+   b) Toque em "Instalar app" no topo da página (se aparecer) ou no menu ⋮ > "Adicionar à tela inicial" > "Instalar".
+   c) O ícone aparece junto com os outros apps. Depois da primeira abertura, funciona sem internet.
+
+3. Para medir o tempo
+   - Ligue o baixo numa interface que funcione com celular (USB-C) e ouça a bateria no fone ligado nela,
+     ou use o microfone do celular perto do amplificador com a bateria no fone.
+   - Fone Bluetooth atrasa o som: funciona depois de calibrar, mas fone com fio é melhor.
+   - Na primeira vez, ative a entrada de áudio, permita o microfone e clique em Calibrar.
+
+Para atualizar depois: envie o novo index.html para o mesmo repositório. O celular pega a versão nova
+na abertura seguinte (às vezes precisa abrir duas vezes).
